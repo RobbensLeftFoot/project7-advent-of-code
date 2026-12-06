@@ -1,5 +1,3 @@
-
-
 // Load Node's built-in file system module to read the input file
 // https://nodejs.org/api/fs.html#fsreadfilesyncpath-options
 const fs = require('fs');

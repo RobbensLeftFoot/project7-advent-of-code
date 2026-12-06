@@ -1,11 +1,3 @@
-
-//   and each letter is a question they answered "yes" to.
-//   Part 1: per group, count questions ANYONE answered yes to; sum the counts.
-//   Part 2: per group, count questions EVERYONE answered yes to; sum the counts.
-// Approach: split into groups on blank lines, then into people on newlines.
-//   Part 1 uses a Set to remove duplicate letters. Part 2 keeps only the
-//   first person's letters that every other person also has.
-
 // Load Node's built-in file system module
 // https://nodejs.org/api/fs.html#fsreadfilesyncpath-options
 const fs = require('fs');

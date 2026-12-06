@@ -1,4 +1,3 @@
-// Day 3: Toboggan Trajectory
 // Load Node's built-in file system module
 // https://nodejs.org/api/fs.html#fsreadfilesyncpath-options
 const fs = require('fs');

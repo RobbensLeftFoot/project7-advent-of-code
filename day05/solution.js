@@ -1,8 +1,3 @@
-
-// Approach: "lower half/upper half" is how binary works, so replace F,L with 0
-//   and B,R with 1. The whole 10-digit binary number equals the seat ID directly
-//   (the first 7 digits are the row; multiplying by 8 shifts them left 3 binary places).
-
 // Load Node's built-in file system module
 // https://nodejs.org/api/fs.html#fsreadfilesyncpath-options
 const fs = require('fs');

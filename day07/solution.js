@@ -1,10 +1,3 @@
-// Day 7: Handy Haversacks
-// Problem: Each rule says which bags (and how many) a colored bag must contain.
-//   Part 1: count how many colors can eventually contain a "shiny gold" bag.
-//   Part 2: count how many individual bags are required inside one shiny gold bag.
-// Approach: turn the rules into an object (color -> list of inner bags), then
-//   use recursion (a function that calls itself) to follow bags inside bags.
-
 // Load Node's built-in file system module
 // https://nodejs.org/api/fs.html#fsreadfilesyncpath-options
 const fs = require('fs');

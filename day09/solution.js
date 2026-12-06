@@ -1,13 +1,3 @@
-// Day 9: Encoding Error
-// Problem: After a preamble of 25 numbers, each number should be the sum of
-//   two different numbers among the 25 numbers right before it.
-//   Part 1: find the first number that breaks this rule.
-//   Part 2: find a run of consecutive numbers (at least 2) that adds up to the
-//           Part 1 answer, then add the smallest and largest numbers in that run.
-// Approach: Part 1 checks every pair in the previous 25 numbers (like Day 1).
-//   Part 2 tries each starting position and keeps adding numbers until the
-//   total reaches or passes the target.
-
 // Load Node's built-in file system module
 // https://nodejs.org/api/fs.html#fsreadfilesyncpath-options
 const fs = require('fs');
